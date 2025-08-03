@@ -1,0 +1,22 @@
+{
+  "name": "wdw",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel main.jsx -o .build/main.js && esbuild .build/main.js --bundle --outfile=dist/bundle.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@babel/cli": "^7.28.0",
+    "esbuild": "^0.25.8",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@babel/preset-react": "^7.27.1"
+  }
+}
